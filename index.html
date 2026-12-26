@@ -24,13 +24,13 @@
     />
 
     <!-- Modular Stylesheets -->
-    <link rel="stylesheet" href="variables.css" />
-    <link rel="stylesheet" href="base.css" />
-    <link rel="stylesheet" href="animations.css" />
-    <link rel="stylesheet" href="opening.css" />
-    <link rel="stylesheet" href="countdown.css" />
-    <link rel="stylesheet" href="venue.css" />
-    <link rel="stylesheet" href="scratch.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/opening.css" />
+    <link rel="stylesheet" href="css/sections/countdown.css" />
+    <link rel="stylesheet" href="css/sections/venue.css" />
+    <link rel="stylesheet" href="css/sections/scratch.css" />
   </head>
 
   <body class="is-invitation-locked">
@@ -798,7 +798,9 @@
     </button>
 
     <!-- Background Nasheed Audio -->
-    <audio id="bg-music" loop preload="auto"></audio>
+    <audio id="bg-music" loop preload="auto" playsinline>
+      <source src="assets/audio/weddingg.mp3" type="audio/mpeg" />
+    </audio>
 
     <!-- Floating Audio Toggle -->
     <button
@@ -822,13 +824,13 @@
     <div id="app-toast" class="app-toast" role="status" aria-live="polite"></div>
 
     <!-- Modular Scripts -->
-    <script src="config.js" defer></script>
-    <script src="particles.js" defer></script>
-    <script src="audio.js" defer></script>
-    <script src="opening.js" defer></script>
-    <script src="scratch.js" defer></script>
-    <script src="countdown.js" defer></script>
-    <script src="venue.js" defer></script>
-    <script src="main.js" defer></script>
+    <script src="js/config.js" defer></script>
+    <script src="js/particles.js" defer></script>
+    <script src="js/audio.js" defer></script>
+    <script src="js/opening.js" defer></script>
+    <script src="js/modules/scratch.js" defer></script>
+    <script src="js/modules/countdown.js" defer></script>
+    <script src="js/modules/venue.js" defer></script>
+    <script src="js/main.js" defer></script>
   </body>
 </html>
