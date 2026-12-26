@@ -1,0 +1,66 @@
+/* ==========================================================================
+   DESIGN TOKENS — Royal Emerald & Champagne Gold Nikah Theme
+   ========================================================================== */
+
+:root {
+  /* Core Palette — Royal Emerald Velvet, Antique Champagne Gold & Pearl Ivory */
+  --color-velvet-deep: #031510;
+  --color-velvet-base: #06241b;
+  --color-velvet-rich: #0d3b2d;
+  --color-velvet-glow: #145340;
+
+  --color-gold-light: #f6e4aa;
+  --color-gold-primary: #d4af37;
+  --color-gold-antique: #b8912f;
+  --color-gold-bronze: #856318;
+  --color-gold-sheen: linear-gradient(
+    135deg,
+    #96711f 0%,
+    #d4af37 28%,
+    #f9ecc0 50%,
+    #d4af37 72%,
+    #8c671a 100%
+  );
+
+  --color-ivory: #faf5e8;
+  --color-ivory-muted: rgba(250, 245, 232, 0.8);
+  --color-ivory-subtle: rgba(250, 245, 232, 0.56);
+  --color-cream-card: #f8f2e4;
+  --color-ink-royal: #0a2b21;
+
+  /* Typography */
+  --font-arabic: 'Amiri', 'Traditional Arabic', Georgia, serif;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-royal: 'Cinzel', Georgia, serif;
+  --font-script: 'Great Vibes', 'Brush Script MT', cursive;
+  --font-body: 'Lora', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.68rem, 1.8vw, 0.76rem);
+  --text-sm: clamp(0.82rem, 2.2vw, 0.94rem);
+  --text-base: clamp(0.94rem, 2.5vw, 1.06rem);
+  --text-lg: clamp(1.15rem, 3.2vw, 1.4rem);
+  --text-couple: clamp(2.4rem, 8.8vw, 4.4rem);
+  --text-ampersand: clamp(1.9rem, 6.4vw, 3.2rem);
+
+  /* Elevation & Glow */
+  --shadow-card: 0 30px 75px rgba(0, 0, 0, 0.62),
+    0 0 0 1px rgba(212, 175, 55, 0.28);
+  --shadow-seal: 0 12px 30px rgba(0, 0, 0, 0.48),
+    0 0 24px rgba(212, 175, 55, 0.26);
+
+  /* Motion */
+  --ease-royal: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-door: 1.45s;
+
+  /* Layering */
+  --z-stage: 10;
+  --z-opening: 100;
+  --z-doors: 110;
+  --z-content: 120;
+  --z-particles: 130;
+  --z-floating-ui: 200;
+  --z-toast: 220;
+}

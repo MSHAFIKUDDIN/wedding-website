@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e4aa" />
+      <stop offset="50%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#96721f" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#06241b" />
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.72" />
+  <!-- Elegant Crescent Moon -->
+  <path d="M36 16a16 16 0 1 0 11 26 12.5 12.5 0 1 1-11-26z" fill="url(#g)" />
+  <!-- Delicate 8-point star -->
+  <polygon points="41,21 42.6,24.6 46.5,25 43.6,27.5 44.5,31.3 41,29.3 37.5,31.3 38.4,27.5 35.5,25 39.4,24.6" fill="url(#g)" />
+</svg>

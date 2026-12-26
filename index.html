@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#06241b" />
+    <meta
+      name="description"
+      content="Nikah & Reception invitation for Hassan Sharafuddin & Suhila Banu — 21 & 22 August 2027, Mangalore."
+    />
+    <title>Hassan Sharafuddin &amp; Suhila Banu — Nikah &amp; Reception Invitation</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+    <!-- Luxury Typography + Arabic Calligraphy -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Modular Stylesheets -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/opening.css" />
+    <link rel="stylesheet" href="css/sections/countdown.css" />
+    <link rel="stylesheet" href="css/sections/venue.css" />
+    <link rel="stylesheet" href="css/sections/scratch.css" />
+  </head>
+
+  <body class="is-invitation-locked">
+    <!-- Subtle Golden Stardust Layer -->
+    <canvas id="particles-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- =====================================================================
+         COVER: EMBOSSED ENVELOPE & WAX SEAL ("Tap to open")
+         ===================================================================== -->
+    <section
+      id="opening-screen"
+      class="opening-screen"
+      aria-label="Wedding Invitation Envelope Cover"
+    >
+      <div class="envelope-stage">
+        <!-- Skip Button (top-right) -->
+        <button type="button" id="skip-opening-btn" class="skip-btn">
+          SKIP &rsaquo;
+        </button>
+
+        <!-- Lower Envelope Body + Ornamental "YOU ARE INVITED" -->
+        <div class="envelope-body">
+          <div class="envelope-emboss" aria-hidden="true"></div>
+
+          <div class="envelope-invited-block">
+            <!-- Top Filigree Flourish -->
+            <svg
+              class="envelope-swirl"
+              viewBox="0 0 220 36"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M110 26 C98 26, 94 12, 82 12 C72 12, 68 22, 76 24 C81 25, 84 20, 80 18 M110 26 C122 26, 126 12, 138 12 C148 12, 152 22, 144 24 C139 25, 136 20, 140 18"
+                stroke="currentColor"
+                stroke-width="1.3"
+                stroke-linecap="round"
+              />
+              <path
+                d="M82 20 C62 24, 38 16, 18 22 M138 20 C158 24, 182 16, 202 22"
+                stroke="currentColor"
+                stroke-width="1"
+                stroke-opacity="0.7"
+                stroke-linecap="round"
+              />
+              <circle cx="110" cy="10" r="2.2" fill="currentColor" />
+            </svg>
+
+            <p class="envelope-invited-text">You Are Invited</p>
+
+            <!-- Bottom Heart & Swirl -->
+            <div class="envelope-heart-row" aria-hidden="true">
+              <svg
+                class="envelope-swirl"
+                style="width: clamp(68px, 18vw, 96px);"
+                viewBox="0 0 100 18"
+                fill="none"
+              >
+                <path
+                  d="M96 9 C74 9, 64 3, 46 9 C32 14, 18 5, 4 9"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <svg
+                class="envelope-heart-row__heart"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                />
+              </svg>
+              <svg
+                class="envelope-swirl"
+                style="width: clamp(68px, 18vw, 96px); transform: scaleX(-1);"
+                viewBox="0 0 100 18"
+                fill="none"
+              >
+                <path
+                  d="M96 9 C74 9, 64 3, 46 9 C32 14, 18 5, 4 9"
+                  stroke="currentColor"
+                  stroke-width="1.1"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+
+            <p class="envelope-nasheed-hint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
+              <span>Tap seal to open &amp; begin Nasheed</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Top V-Shaped Envelope Flap with Gold Trim -->
+        <div class="envelope-flap" aria-hidden="true">
+          <div class="envelope-flap__face"></div>
+          <svg
+            class="envelope-flap__trim"
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+          >
+            <defs>
+              <linearGradient id="flapGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#a67c22" />
+                <stop offset="50%" stop-color="#f9ecc0" />
+                <stop offset="100%" stop-color="#a67c22" />
+              </linearGradient>
+            </defs>
+            <polyline
+              points="0,0 50,96 100,0"
+              fill="none"
+              stroke="url(#flapGold)"
+              stroke-width="0.9"
+            />
+          </svg>
+        </div>
+
+        <!-- 3D Melted Gold Wax Seal ("Tap to open") -->
+        <button
+          type="button"
+          id="open-invitation-btn"
+          class="wax-seal-btn"
+          aria-label="Tap to open wedding invitation"
+        >
+          <svg class="wax-seal__svg" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="waxGoldOuter" cx="38%" cy="32%" r="68%">
+                <stop offset="0%" stop-color="#fff4c4" />
+                <stop offset="35%" stop-color="#e3bd56" />
+                <stop offset="72%" stop-color="#b88924" />
+                <stop offset="100%" stop-color="#7c5610" />
+              </radialGradient>
+              <radialGradient id="waxGoldInner" cx="42%" cy="36%" r="65%">
+                <stop offset="0%" stop-color="#f9e69f" />
+                <stop offset="65%" stop-color="#d4a738" />
+                <stop offset="100%" stop-color="#9e721a" />
+              </radialGradient>
+            </defs>
+            <!-- Organic melted wax silhouette -->
+            <path
+              d="M60,5 C72,4 82,11 92,15 C102,19 111,28 113,40 C115,52 117,64 111,76 C105,88 97,99 85,106 C73,113 58,116 45,112 C32,108 20,101 13,89 C6,77 4,62 8,48 C12,34 17,22 28,14 C39,6 48,6 60,5 Z"
+              fill="url(#waxGoldOuter)"
+            />
+            <!-- Raised inner medallion -->
+            <circle
+              cx="60"
+              cy="60"
+              r="40"
+              fill="url(#waxGoldInner)"
+              stroke="#78520e"
+              stroke-width="1.4"
+              stroke-opacity="0.55"
+            />
+            <circle
+              cx="60"
+              cy="60"
+              r="35"
+              fill="none"
+              stroke="#fff4c4"
+              stroke-width="0.9"
+              stroke-opacity="0.65"
+            />
+          </svg>
+
+          <span class="wax-seal__label">
+            <span>Tap</span>
+            <span>to</span>
+            <span>open</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         MAIN INVITATION FLOW
+         ===================================================================== -->
+    <main id="invitation-stage" class="invitation-stage" aria-hidden="true">
+      <!-- PAGE 1: INVITATION CARD (Hassan Sharafuddin, Son of Mr. Thajuddin & Mrs. Shareefa) -->
+      <section
+        id="invitation-card"
+        class="invite-card-section"
+        aria-label="Formal Nikah Invitation Card"
+      >
+        <div class="royal-invite-arch">
+          <svg class="nikah__crest" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="hilalGoldCard" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f9ecc0" />
+                <stop offset="50%" stop-color="#d4af37" />
+                <stop offset="100%" stop-color="#96711f" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M35 8a20 20 0 1 0 14 33 15.5 15.5 0 1 1-14-33z"
+              fill="url(#hilalGoldCard)"
+            />
+            <polygon
+              points="43,15 44.9,19.4 49.7,19.9 46.1,23.1 47.2,27.8 43,25.3 38.8,27.8 39.9,23.1 36.3,19.9 41.1,19.4"
+              fill="url(#hilalGoldCard)"
+            />
+          </svg>
+
+          <p class="nikah__arabic">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+          <p id="invite-eyebrow" class="nikah__eyebrow">Wedding Invitation</p>
+          <h2 id="invite-title" class="nikah__title" style="margin-bottom: 0.6rem;">
+            The Wedding of
+          </h2>
+          <p id="invite-prelude" class="invite-prelude">
+            With the blessings of Allah (SWT) and our families, we cordially
+            invite you to the wedding celebration of
+          </p>
+
+          <div class="invite-person">
+            <h2 id="invite-groom-name" class="invite-person__name">
+              Hassan Sharafuddin
+            </h2>
+            <p id="invite-groom-parents-label" class="invite-person__parents-label">
+              Son of
+            </p>
+            <p id="invite-groom-parents" class="invite-person__parents">
+              Mr. Thajuddin &amp; Mrs. Shareefa
+            </p>
+          </div>
+
+          <p class="invite-amp" aria-hidden="true">&amp;</p>
+
+          <div class="invite-person">
+            <h2 id="invite-bride-name" class="invite-person__name">
+              Suhila Banu
+            </h2>
+            <p id="invite-bride-parents-label" class="invite-person__parents-label">
+              Daughter of
+            </p>
+            <p id="invite-bride-parents" class="invite-person__parents">
+              Mr. Abdul Khader &amp; Mrs. Sahida Banu
+            </p>
+          </div>
+
+          <div class="invite-divider" aria-hidden="true">
+            <span class="invite-divider__line"></span>
+            <span class="invite-divider__diamond"></span>
+            <span class="invite-divider__line"></span>
+          </div>
+
+          <p class="invite-date-line">
+            21 &amp; 22 August 2027 &bull; Mangalore
+          </p>
+
+          <a href="#nikah" class="slide-nav-link">
+            <span>Next: Nikah Ceremony</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- PAGE 2: NIKAH PAGE (Badriya Juma Masjid, Derlakatte • 21/08/2027 • 4:30 PM) -->
+      <section
+        id="nikah"
+        class="reception-slide"
+        aria-label="Nikah Ceremony and Location"
+      >
+        <div class="slide-container">
+          <span class="slide-step-badge slide-step-badge--light">
+            Nikah Ceremony
+          </span>
+
+          <header class="section-header">
+            <p id="nikah-eyebrow" class="section-header__eyebrow">
+              The Sacred Union
+            </p>
+            <h2 id="nikah-title" class="section-header__title">
+              Nikah Ceremony
+            </h2>
+            <div class="section-header__ornament" aria-hidden="true">
+              <span class="section-header__line"></span>
+              <svg class="section-header__star" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="6" y="6" width="12" height="12" />
+                <rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" />
+              </svg>
+              <span class="section-header__line"></span>
+            </div>
+            <p id="nikah-date" class="section-header__date">
+              Saturday, 21 August 2027 &bull; 4:30 PM
+            </p>
+            <p class="section-header__subtitle">
+              Badriya Juma Masjid, Derlakatte, Mangalore
+            </p>
+          </header>
+
+          <div class="venue-grid">
+            <div class="venue-card venue-card--light">
+              <span class="venue-card__badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Nikah Venue</span>
+              </span>
+
+              <h3 id="nikah-venue-name" class="venue-card__name">
+                Badriya Juma Masjid
+              </h3>
+              <p id="nikah-address" class="venue-card__address">
+                Derlakatte, Mangalore, Karnataka
+              </p>
+
+              <span class="venue-card__date-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <span>21 / 08 / 2027 &bull; 4:30 PM</span>
+              </span>
+
+              <div class="venue-actions">
+                <a
+                  id="nikah-directions-btn"
+                  class="venue-btn venue-btn--emerald"
+                  href="https://maps.app.goo.gl/L5J3s4T1YW5Vbeqq9?g_st=iw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Get Directions</span>
+                </a>
+
+                <button
+                  type="button"
+                  id="nikah-copy-btn"
+                  class="venue-btn venue-btn--ghost-dark"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span>Copy Address</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="venue-map-card">
+              <div class="venue-map-card__inner">
+                <div class="venue-map-fallback">
+                  <div class="venue-map-fallback__pin" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <p id="nikah-map-title" class="venue-map-fallback__title">
+                    Badriya Juma Masjid
+                  </p>
+                  <p id="nikah-map-city" class="venue-map-fallback__city">
+                    Derlakatte, Mangalore
+                  </p>
+                  <button
+                    type="button"
+                    id="nikah-load-map-btn"
+                    class="venue-map-load-btn"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span>View Interactive Map</span>
+                  </button>
+                </div>
+
+                <iframe
+                  id="nikah-map-iframe"
+                  class="venue-map-iframe"
+                  title="Badriya Juma Masjid Derlakatte Map"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="#scratch"
+            class="slide-nav-link"
+            style="color: #0d3b2d; border-color: rgba(143, 104, 24, 0.45);"
+          >
+            <span>Next: Scratch to Reveal</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- PAGE 3: SCRATCH TO REVEAL (Heart-Shaped Gold Foil) -->
+      <section
+        id="scratch"
+        class="scratch-section"
+        aria-label="Scratch to Reveal Invitation"
+      >
+        <!-- Reusable Vector Heart ClipPath -->
+        <svg class="sr-only" width="0" height="0" aria-hidden="true">
+          <defs>
+            <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+              <path
+                d="M0.5,0.21 C0.42,0.03 0.05,0.03 0.05,0.35 C0.05,0.62 0.34,0.80 0.5,0.96 C0.66,0.80 0.95,0.62 0.95,0.35 C0.95,0.03 0.58,0.03 0.5,0.21 Z"
+              />
+            </clipPath>
+          </defs>
+        </svg>
+
+        <div class="slide-container">
+          <div class="scratch-header">
+            <h2 id="scratch-title" class="scratch-header__title">
+              Scratch to Reveal
+            </h2>
+            <p id="scratch-subtitle" class="scratch-header__subtitle">
+              Gently rub the golden heart below to reveal your invitation
+            </p>
+          </div>
+
+          <div class="scratch-heart-wrap">
+            <!-- Outer Metallic Gold Heart Border -->
+            <svg
+              class="scratch-heart-border"
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <defs>
+                <linearGradient id="heartGoldBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f9ecc0" />
+                  <stop offset="50%" stop-color="#d4af37" />
+                  <stop offset="100%" stop-color="#96711f" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M50,21 C42,3 5,3 5,35 C5,62 34,80 50,96 C66,80 95,62 95,35 C95,3 58,3 50,21 Z"
+                fill="none"
+                stroke="url(#heartGoldBorder)"
+                stroke-width="2.2"
+              />
+            </svg>
+
+            <div class="scratch-heart-inner">
+              <h3 id="scratch-reveal-heading" class="scratch-reveal__heading">
+                You Are Invited
+              </h3>
+              <p id="scratch-reveal-subtext" class="scratch-reveal__subtext">
+                Please grace us with your presence and du’a on our Nikah
+              </p>
+
+              <div class="scratch-reveal__details">
+                <span id="scratch-reveal-date" class="scratch-reveal__date">
+                  Saturday, 21 August 2027
+                </span>
+                <span id="scratch-reveal-time" class="scratch-reveal__time">
+                  4:30 PM
+                </span>
+              </div>
+
+              <p id="scratch-reveal-venue" class="scratch-reveal__venue">
+                Badriya Juma Masjid, Derlakatte
+              </p>
+
+              <canvas
+                id="scratch-canvas"
+                class="scratch-canvas"
+                aria-label="Heart-shaped gold foil scratch card"
+              ></canvas>
+            </div>
+          </div>
+
+          <a href="#countdown" class="slide-nav-link">
+            <span>Next: Nikah Countdown</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- PAGE 4: COUNTDOWN -->
+      <section
+        id="countdown"
+        class="reception-slide"
+        aria-label="Nikah Countdown"
+      >
+        <div class="slide-container">
+          <span class="slide-step-badge slide-step-badge--light">
+            Save the Date
+          </span>
+
+          <header class="section-header">
+            <p class="section-header__eyebrow">Counting Down to Forever</p>
+            <h2 class="section-header__title">Nikah Countdown</h2>
+            <div class="section-header__ornament" aria-hidden="true">
+              <span class="section-header__line"></span>
+              <svg class="section-header__star" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="6" y="6" width="12" height="12" />
+                <rect x="6" y="6" width="12" height="12" transform="rotate(45 12 12)" />
+              </svg>
+              <span class="section-header__line"></span>
+            </div>
+            <p class="section-header__date">
+              Saturday, 21 August 2027 &bull; 4:30 PM
+            </p>
+          </header>
+
+          <div
+            id="nikah-cd-grid"
+            class="countdown-grid countdown-grid--light"
+            role="timer"
+            aria-live="off"
+          >
+            <div class="countdown-tile">
+              <span id="nikah-cd-days" class="countdown-tile__value">00</span>
+              <span class="countdown-tile__label">Days</span>
+            </div>
+            <div class="countdown-tile">
+              <span id="nikah-cd-hours" class="countdown-tile__value">00</span>
+              <span class="countdown-tile__label">Hours</span>
+            </div>
+            <div class="countdown-tile">
+              <span id="nikah-cd-minutes" class="countdown-tile__value">00</span>
+              <span class="countdown-tile__label">Minutes</span>
+            </div>
+            <div class="countdown-tile">
+              <span id="nikah-cd-seconds" class="countdown-tile__value">00</span>
+              <span class="countdown-tile__label">Seconds</span>
+            </div>
+          </div>
+
+          <p
+            id="nikah-cd-complete"
+            class="countdown-complete countdown-complete--light"
+          ></p>
+
+          <div class="save-date-actions">
+            <button
+              type="button"
+              id="nikah-calendar-btn"
+              class="venue-btn venue-btn--emerald"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+              <span>Save Nikah to Calendar</span>
+            </button>
+
+            <a href="#celebrations" class="venue-btn venue-btn--ghost-dark">
+              <span>Next: The Celebrations</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 5: THE CELEBRATIONS (Nikah 21/08/2027 & Reception 22/08/2027) -->
+      <section
+        id="celebrations"
+        class="celebrations-section"
+        aria-label="The Celebrations"
+      >
+        <div class="slide-container">
+          <p class="nikah__eyebrow">Two Blessed Days</p>
+          <h2 class="nikah__title" style="margin-bottom: 0.5rem;">
+            The Celebrations
+          </h2>
+          <p class="invite-prelude" style="margin-bottom: 2.2rem;">
+            Join us with your prayers and presence at both joyous gatherings
+          </p>
+
+          <div class="celebrations-grid">
+            <!-- Celebration 1: Nikah -->
+            <article class="celebration-card">
+              <span class="celebration-card__tag">Day One &bull; Nikah</span>
+              <h3 class="celebration-card__title">Nikah Ceremony</h3>
+
+              <div class="celebration-card__meta">
+                <div class="celebration-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                  <span id="celeb-nikah-date">Saturday, 21 August 2027</span>
+                </div>
+                <div class="celebration-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                  <span id="celeb-nikah-time">4:30 PM</span>
+                </div>
+                <div class="celebration-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span id="celeb-nikah-venue">
+                    Badriya Juma Masjid, Derlakatte, Mangalore
+                  </span>
+                </div>
+              </div>
+
+              <div class="venue-actions">
+                <a
+                  id="celeb-nikah-dir"
+                  class="venue-btn venue-btn--gold"
+                  href="https://maps.app.goo.gl/L5J3s4T1YW5Vbeqq9?g_st=iw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Directions</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Celebration 2: Reception -->
+            <article class="celebration-card celebration-card--walima">
+              <span class="celebration-card__tag">Day Two &bull; Walima</span>
+              <h3 class="celebration-card__title">Wedding Reception</h3>
+
+              <div class="celebration-card__meta">
+                <div class="celebration-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                  <span id="celeb-reception-date">Sunday, 22 August 2027</span>
+                </div>
+                <div class="celebration-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                  <span id="celeb-reception-time">12:00 PM Onwards</span>
+                </div>
+                <div class="celebration-meta-row">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span id="celeb-reception-venue">
+                    Unity Hall, Kallapu, Mangalore
+                  </span>
+                </div>
+              </div>
+
+              <div class="venue-actions">
+                <button
+                  type="button"
+                  id="reception-calendar-btn"
+                  class="venue-btn venue-btn--emerald"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18" />
+                  </svg>
+                  <span>Save Reception</span>
+                </button>
+
+                <a
+                  id="celeb-reception-dir"
+                  class="venue-btn venue-btn--ghost-dark"
+                  href="https://maps.app.goo.gl/hNQJtjZB2a9ACcfE8?g_st=ic"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                  </svg>
+                  <span>Directions</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- MINIMAL CLOSING FOOTER -->
+      <footer class="site-footer" aria-label="Invitation Footer">
+        <svg class="footer-crescent" viewBox="0 0 64 56" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="hilalGold3" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f9ecc0" />
+              <stop offset="50%" stop-color="#d4af37" />
+              <stop offset="100%" stop-color="#96711f" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M35 8a20 20 0 1 0 14 33 15.5 15.5 0 1 1-14-33z"
+            fill="url(#hilalGold3)"
+          />
+          <polygon
+            points="43,15 44.9,19.4 49.7,19.9 46.1,23.1 47.2,27.8 43,25.3 38.8,27.8 39.9,23.1 36.3,19.9 41.1,19.4"
+            fill="url(#hilalGold3)"
+          />
+        </svg>
+
+        <p id="footer-dua" class="footer-dua">
+          May Allah bless this union with love, mercy, and barakah.
+        </p>
+        <h2 id="footer-names" class="footer-names text-gold-gradient">
+          Hassan Sharafuddin &amp; Suhila Banu
+        </h2>
+        <p id="footer-date" class="footer-date">
+          21 &amp; 22 August 2027 &bull; Mangalore
+        </p>
+        <a href="#invitation-card" class="footer-top-link">
+          <svg
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+          <span>Back to Top</span>
+        </a>
+      </footer>
+    </main>
+
+    <!-- Discreet Replay Cover Pill -->
+    <button
+      type="button"
+      id="replay-opening-btn"
+      class="replay-pill"
+      aria-label="Replay opening invitation animation"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+        <path d="M3 3v5h5" />
+      </svg>
+      <span>Replay Cover</span>
+    </button>
+
+    <!-- Background Nasheed Audio -->
+    <audio id="bg-music" loop preload="auto"></audio>
+
+    <!-- Floating Audio Toggle -->
+    <button
+      type="button"
+      id="audio-toggle-btn"
+      class="audio-toggle"
+      aria-label="Play background music"
+      aria-pressed="false"
+      title="Toggle background Nasheed"
+    >
+      <span class="audio-bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+      <span class="audio-toggle__slash" aria-hidden="true"></span>
+    </button>
+
+    <!-- Minimal Status Toast -->
+    <div id="app-toast" class="app-toast" role="status" aria-live="polite"></div>
+
+    <!-- Modular Scripts -->
+    <script src="js/config.js" defer></script>
+    <script src="js/particles.js" defer></script>
+    <script src="js/audio.js" defer></script>
+    <script src="js/opening.js" defer></script>
+    <script src="js/modules/scratch.js" defer></script>
+    <script src="js/modules/countdown.js" defer></script>
+    <script src="js/modules/venue.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
